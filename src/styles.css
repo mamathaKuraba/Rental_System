@@ -1,0 +1,22 @@
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background-color: #e9f0ff;
+}
+
+.page-content {
+  margin-top: 20px;
+}
+
+input {
+  padding: 8px;
+  width: 200px;
+  margin-top: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button:hover {
+  cursor: pointer;
+  opacity: 0.9;
+}
